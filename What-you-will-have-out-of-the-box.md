@@ -1,5 +1,12 @@
 ### GitHub action file
 
+- Configured action file without any input or output. Feel free to add those if needed. More information [here](https://docs.github.com/en/actions/creating-actions/metadata-syntax-for-github-actions).
+- The following default values:
+  - Branding icon is `terminal`.
+  - Branding color is `gray-dark` (you can check these values [here](https://haya14busa.github.io/github-action-brandings/)).
+  - Runs on `node12`.
+  - `name`, `author` and `description` are based on your input during `make run` run.
+
 ### Source code
 
 - `index.ts` file with basic code. All what you need to do is to start adding your code under the `// Your main code here` comment.
@@ -66,3 +73,5 @@ The following npm targets that you can use:
 ### VS Code
 
 - VS Code settings file that have some basic settings for easier development.
+
+> `[1]` You can run either `npm run security:auth` and then provide token in interactive mode or `npm run security:auth -- ${TOKEN}` in case you want to run it in non-interactive mode.
