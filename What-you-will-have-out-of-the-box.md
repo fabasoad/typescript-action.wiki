@@ -67,7 +67,7 @@ The following npm targets that you can use:
   - checking that you're **not** committing into `main` branch.
   - checking that you're **not** committing any sensitive information.
   - running `lint` and `test` commands on each `git push`.
-  - building bundle (`dist/index.js`) file (that is used as a main file for GitHub Action) on each `git commit`. So don't worry if you forget to build a bundle on top of your latest changes - thi hook will do that for you.
+  - building bundle (`dist/index.js`) file (that is used as a main file for GitHub Action) on each `git commit`. So don't worry if you forget to build a bundle on top of your latest changes - this hook will do that for you.
 - `.gitignore` file with basic patterns.
 
 ### VS Code
