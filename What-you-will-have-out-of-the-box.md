@@ -54,7 +54,7 @@ The following npm targets that you can use:
 - Twice a month check `npm` updates and create PR automatically in case of any new versions are exist.
 - `Create release` pipeline that will create a new release when you merge your MR into `main` branch.
 - `Unit tests` pipeline that will run `lint` and `test` commands on each push to `main`, `feature/*` or `bugfix/*` branches.
-- `Yaml Lint` pipeline that will lint `yaml` files in case of any of them have been changed.
+- `Lint` pipeline that has 2 jobs - `YAML Lint` and `Markdown Lint`. Both are running on each `push` to any branch.
 
 ### GitHub files
 
