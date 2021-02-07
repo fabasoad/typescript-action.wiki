@@ -70,7 +70,7 @@ The following npm targets that you can use:
 ## CI
 
 - `Security tests` using [Snyk](https://snyk.io) and [CodeQL](https://github.com/github/codeql-action).
-- Twice a month check `npm` updates and create PR automatically in case of any new versions are exist.
+- `Check updates` pipeline twice a month checks `npm` updates and creates PR automatically in case of any new versions are exist.
 - `Create release` pipeline that will create a new release when you merge your MR into `main` branch.
 - `Unit tests` pipeline that will run `lint` and `test` commands on each push to `main`, `feature/*` or `bugfix/*` branches.
 - `Lint` pipeline that has 2 jobs - `YAML Lint` and `Markdown Lint`. Both are running on each `push` to any branch.
