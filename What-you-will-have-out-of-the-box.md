@@ -1,4 +1,17 @@
-### GitHub action file
+## TL;DR
+
+* [GitHub action file](#github-action-file)
+* [Source code](#source-code)
+* [npm](#npm)
+* [Tests](#tests)
+* [Integrations](#integrations)
+* [CI](#ci)
+* [GitHub files](#github-files)
+* [git](#git)
+* [VS Code](#vs-code)
+* [Badges in README](#badges-in-readme)
+
+## GitHub action file
 
 - Configured action file without any input or output. Feel free to add those if needed. More information [here](https://docs.github.com/en/actions/creating-actions/metadata-syntax-for-github-actions).
 - The following default values:
@@ -7,7 +20,7 @@
   - Runs on `node12`.
   - `name`, `author` and `description` are based on your input during `make` run.
 
-### Source code
+## Source code
 
 - `index.ts` file with basic code. All what you need to do is to start adding your code under the `// Your main code here` comment.
 - Logging mechanism that you can use in your code. It is using [winston](https://www.npmjs.com/package/winston) library. Code example:
@@ -26,7 +39,7 @@ Output:
 2021-02-07 02:48:03 [index.ts] info: Hello world!
 ```
 
-### npm
+## npm
 
 The following npm targets that you can use:
 
@@ -43,18 +56,18 @@ The following npm targets that you can use:
 | `snyk-protect`  | Reads `.snyk` policy file to determine what patches to apply     |
 | `test`          | Run unit tests using `jest`                                      |
 
-### Tests
+## Tests
 
 - Configured `jest` library with coverage threshold (`80%` by default).
 - Coverage tests folder structure with basic test as a start.
 
-### Integrations
+## Integrations
 
 - [CodeClimate](https://codeclimate.com/) shows tests coverage and maintainability for your project.
 - [Snyk](https://snyk.io/) for security testing.
 - [LGTM](https://lgtm.com/) for tracking code quality.
 
-### CI
+## CI
 
 - `Security tests` using [Snyk](https://snyk.io) and [CodeQL](https://github.com/github/codeql-action).
 - Twice a month check `npm` updates and create PR automatically in case of any new versions are exist.
@@ -62,12 +75,12 @@ The following npm targets that you can use:
 - `Unit tests` pipeline that will run `lint` and `test` commands on each push to `main`, `feature/*` or `bugfix/*` branches.
 - `Lint` pipeline that has 2 jobs - `YAML Lint` and `Markdown Lint`. Both are running on each `push` to any branch.
 
-### GitHub files
+## GitHub files
 
 - `PR`, `Bug report` and `Feature request` GitHub templates.
 - `README`, `LICENSE` and `Contributing` documentation files.
 
-### git
+## git
 
 - `git` hooks:
   - checking that you're **not** committing into `main` branch.
@@ -76,11 +89,11 @@ The following npm targets that you can use:
   - building bundle (`dist/index.js`) file (that is used as a main file for GitHub Action) on each `git commit`. So don't worry if you forget to build a bundle on top of your latest changes - this hook will do that for you.
 - `.gitignore` file with basic patterns.
 
-### VS Code
+## VS Code
 
 - VS Code settings file that have some basic settings for easier development.
 
-### Badges in README
+## Badges in README
 
 - 10 badges that shows latest release, result of passing pipelines and results from [integrations](#integrations).
 
