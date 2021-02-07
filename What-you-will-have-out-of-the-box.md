@@ -5,7 +5,7 @@
   - Branding icon is `terminal`.
   - Branding color is `gray-dark` (you can check these values [here](https://haya14busa.github.io/github-action-brandings/)).
   - Runs on `node12`.
-  - `name`, `author` and `description` are based on your input during `make run` run.
+  - `name`, `author` and `description` are based on your input during `make` run.
 
 ### Source code
 
