@@ -8,7 +8,7 @@
 * [CI](#ci)
 * [GitHub files](#github-files)
 * [git](#git)
-* [VS Code](#vs-code)
+* [IDE settings](#ide-settings)
 * [Badges in README](#badges-in-readme)
 
 ## GitHub action file
@@ -89,7 +89,7 @@ The following npm targets that you can use:
   - building bundle (`dist/index.js`) file (that is used as a main file for GitHub Action) on each `git commit`. So don't worry if you forget to build a bundle on top of your latest changes - this hook will do that for you.
 - `.gitignore` file with basic patterns.
 
-## VS Code
+## IDE settings
 
 - VS Code settings file that have some basic settings for easier development.
 
