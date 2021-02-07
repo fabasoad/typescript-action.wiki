@@ -48,6 +48,12 @@ The following npm targets that you can use:
 - Configured `jest` library with coverage threshold (`80%` by default).
 - Coverage tests folder structure with basic test as a start.
 
+### Integrations
+
+- [CodeClimate](https://codeclimate.com/) shows tests coverage and maintainability for your project.
+- [Snyk](https://snyk.io/) for security testing.
+- [LGTM](https://lgtm.com/) for tracking code quality.
+
 ### CI
 
 - `Security tests` using [Snyk](https://snyk.io) and [CodeQL](https://github.com/github/codeql-action).
@@ -73,5 +79,9 @@ The following npm targets that you can use:
 ### VS Code
 
 - VS Code settings file that have some basic settings for easier development.
+
+### Badges in README
+
+- 10 badges that shows latest release, result of passing pipelines and results from [integrations](#integrations).
 
 > `[1]` You can run either `npm run security:auth` and then provide token in interactive mode or `npm run security:auth -- ${TOKEN}` in case you want to run it in non-interactive mode.
