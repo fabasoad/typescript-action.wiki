@@ -1,0 +1,68 @@
+### GitHub action file
+
+### Source code
+
+- `index.ts` file with basic code. All what you need to do is to start adding your code under the `// Your main code here` comment.
+- Logging mechanism that you can use in your code. It is using [winston](https://www.npmjs.com/package/winston) library. Code example:
+
+```typescript
+import { Logger } from 'winston'
+import LoggerFactory from './LoggerFactory'
+
+const log: Logger = LoggerFactory.create('index.ts')
+log.info('Hello world!')
+```
+
+Output:
+
+```bash
+2021-02-07 02:48:03 [index.ts] info: Hello world!
+```
+
+### npm
+
+The following npm targets that you can use:
+
+| `npm` target    | Description                                                      |
+|-----------------|------------------------------------------------------------------|
+| `build`         | Build your source code into bundle that is used by GitHub Action |
+| `lint:md`       | Run markdown lint checking                                       |
+| `lint:es`       | Run `eslint` checking                                            |
+| `lint`          | Run both `lint:md` and `lint:es` targets                         |
+| `postinstall`   | Install `git` hooks using `husky`                                |
+| `prepare`       | Run `snyk-protect` target                                        |
+| `security:auth` | Run authentication to `snyk` (token should be provided) `[1]`    |
+| `security:test` | Run security tests using `snyk`                                  |
+| `snyk-protect`  | Reads `.snyk` policy file to determine what patches to apply     |
+| `test`          | Run unit tests using `jest`                                      |
+
+### Tests
+
+- Configured `jest` library with coverage threshold (`80%` by default).
+- Coverage tests folder structure with basic test as a start.
+
+### CI
+
+- `Security tests` using [Snyk](https://snyk.io) and [CodeQL](https://github.com/github/codeql-action).
+- Twice a month check `npm` updates and create PR automatically in case of any new versions are exist.
+- `Create release` pipeline that will create a new release when you merge your MR into `main` branch.
+- `Unit tests` pipeline that will run `lint` and `test` commands on each push to `main`, `feature/*` or `bugfix/*` branches.
+- `Yaml Lint` pipeline that will lint `yaml` files in case of any of them have been changed.
+
+### GitHub files
+
+- `PR`, `Bug report` and `Feature request` GitHub templates.
+- `README`, `LICENSE` and `Contributing` documentation files.
+
+### git
+
+- `git` hooks:
+  - checking that you're **not** committing into `main` branch.
+  - checking that you're **not** committing any sensitive information.
+  - running `lint` and `test` commands on each `git push`.
+  - building bundle (`dist/index.js`) file (that is used as a main file for GitHub Action) on each `git commit`. So don't worry if you forget to build a bundle on top of your latest changes - thi hook will do that for you.
+- `.gitignore` file with basic patterns.
+
+### VS Code
+
+- VS Code settings file that have some basic settings for easier development.
