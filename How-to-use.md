@@ -35,6 +35,7 @@ Go to your repository in GitHub and click on "Settings" tab. Then choose "Secret
 
 ### Parameters that you need to input
 
+- `Package manager` - you can choose either [npm](https://www.npmjs.com/) or [yarn](https://yarnpkg.com/). Default is `yarn`.
 - `Project title` is an actual GitHub Action name. This is what you will see in Marketplace as a title.
 - `Project owner` is an owner of this repository. Basically it's <https://github.com/{THIS}/some-project> part.
 - `Project owner's display name` is the owner's name that is used in public files, like `LICENSE`, `package.json`, `action.yml`, etc.
